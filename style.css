@@ -1,0 +1,161 @@
+/* ===========================================
+   Estilos do Portfólio - Daniel dos Santos Molina Benites
+   =========================================== */
+
+/* Configuração geral da página */
+body {
+    font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+    background-color: #f0f2f5;
+    color: #2b2b2b;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* Cabeçalho */
+header {
+    background-color: #10243e;
+    color: #ffffff;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1 {
+    margin-bottom: 5px;
+    font-size: 32px;
+}
+
+/* Imagem de perfil */
+header img {
+    border-radius: 50%;
+    border: 3px solid #4a90d9;
+    margin-top: 15px;
+}
+
+/* Classe usada para destacar o subtítulo do cabeçalho */
+.destaque {
+    font-size: 18px;
+    color: #a9c6e8;
+    letter-spacing: 0.5px;
+}
+
+/* address dentro do header */
+header address {
+    font-style: normal;
+    margin-top: 15px;
+}
+
+/* Navegação */
+nav {
+    background-color: #ffffff;
+    padding: 15px;
+    text-align: center;
+    border-bottom: 3px solid #10243e;
+}
+
+nav h2 {
+    font-size: 14px;
+    text-transform: uppercase;
+    color: #888888;
+    margin-bottom: 10px;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+/* Links (regra geral, aplicada em todo o site) */
+a {
+    color: #1a5fb4;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+    color: #0d3d7a;
+}
+
+/* Seções */
+section {
+    background-color: #ffffff;
+    max-width: 850px;
+    margin: 25px auto;
+    padding: 25px 30px;
+    border-radius: 10px;
+    border: 1px solid #dcdcdc;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+/* ID usado para destacar a seção "Sobre Mim" de forma diferente das demais */
+#sobre {
+    border-left: 6px solid #4a90d9;
+}
+
+/* Títulos dentro das seções */
+h2 {
+    color: #10243e;
+    border-bottom: 2px solid #10243e;
+    padding-bottom: 8px;
+    margin-top: 0;
+}
+
+/* Listas (ol e dl) */
+ol {
+    padding-left: 20px;
+}
+
+dl dt {
+    font-weight: bold;
+    color: #10243e;
+    margin-top: 10px;
+}
+
+dl dd {
+    margin-left: 0;
+    color: #444444;
+}
+
+/* Tabela */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th,
+td {
+    border: 1px solid #cccccc;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #10243e;
+    color: #ffffff;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f7f9fb;
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #10243e;
+    color: #ffffff;
+    margin-top: 30px;
+}
+
+footer small {
+    font-size: 13px;
+    color: #cccccc;
+}
